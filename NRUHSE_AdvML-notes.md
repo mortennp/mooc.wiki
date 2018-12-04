@@ -1,6 +1,6 @@
 # Course 2: Competitive DS / How to win Kaggle 
 
-##EDA
+## EDA
 * To understand and get intuition about the data, idea -> visual -> hypthesis -> idea
 * Learn the domain
 * Understand how the data was generated/sampled, to set up proper validation
@@ -12,6 +12,15 @@
 * Visualizations to explore feature _relations_:
   * Pairs: scatter plot, correlation plot (pd.scatter_matrix or df.corr+plt.matshow)
   * Groups: df.mean().plot(style='.'), df.mean().sort_values().plot(style='.')
+* Cleaning: Look for constant features and duplicated features (nunique, factorize, drop_duplicates)
+* Identify similarities and differences between train and test features and feature values/statistics
+
+## Validation
+* Holdout (ShuffleSplit), KFold, Leave-one-out
+* Use stratified sampling to preserve the target distribution (of classes or target) over different folds
+* Validation split of train should replicate train/test split of entire dataset
+* In particular for time series prediction validation split should also be time based
+* Tune hyperparams on one split, eval score on another split
 
 ## Metrics
 * MSE is same scale as y, RMSE is not
