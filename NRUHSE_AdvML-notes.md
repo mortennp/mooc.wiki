@@ -1,5 +1,16 @@
 # Course 2: Competitive DS / How to win Kaggle 
 
+## Intro
+* No free lunch: There is no method which outperforms all others for all tasks, or For every method we can construct a task for which this particular method will not be the best
+* sklearn has instruction illustration of [decision surfaces]( http://scikit-learn.org/stable/auto_examples/classification/plot_classifier_comparison.html)
+* Linear models separate space with hyperplane, tree-based models split space into boxes, k-NN rely on distance metric between points
+* NN and GBDT are most powerful and produce smooth non-linear decision surfaces
+
+## Feature preprocessing
+* Non-tree-based models depend hugely on scaling of features
+* sklearn has MinMaxScaler, StandardScaler
+* Order common transform are log1p, np.clip to remove outliers, or np.sqrt
+
 ## EDA
 * To understand and get intuition about the data, idea -> visual -> hypthesis -> idea
 * Learn the domain
@@ -21,6 +32,7 @@
 * Validation split of train should replicate train/test split of entire dataset
 * In particular for time series prediction validation split should also be time based
 * Tune hyperparams on one split, eval score on another split
+* On Kaggle leaderboard shuffle can occur due to: randomness, too little data in total, different public/private test set distributions
 
 ## Metrics
 * MSE is same scale as y, RMSE is not
