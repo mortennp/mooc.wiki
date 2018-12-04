@@ -9,7 +9,27 @@
 ## Feature preprocessing
 * Non-tree-based models depend hugely on scaling of features
 * sklearn has MinMaxScaler, StandardScaler
-* Order common transform are log1p, np.clip to remove outliers, or np.sqrt
+* Order common transform are rank, log1p, np.clip to remove outliers, or np.sqrt
+* An Ordinal feature is a Categorical with sequence/order
+* Use sklearn LabelEncoder or Pandas factorize to convert categories to numbers
+* Categorical features can be frequency encoded ...
+* ... or expanded to several new feature columns with one-hot encoding
+* One-hot used for non-tree-based
+* Label or frequency encoding used for tree-based
+* Common features to add for base date features:
+  * Number of day in week, month, quarter, year
+  * Time after/until next important date (holiday, earnings announcement, etc.)
+* Missing values
+  * Can be filled with -1, -999, mean, median, imputation (fillna)
+  * Or an explicit "XIsNull" feature can be added
+  * But do not fill missing values until after feature generation
+* Bag of words for text features
+  * Create a representation the size of the vocubulary 
+  * First preprocessing: lowercase, lemmatization, stemming, stopwords
+  * Then use bag of words, perhaps on N-grams (CountVectorizer)
+  * Finally apply TFIDF (TfIdfVectorizer)
+* Use embeddings to generate smaller representations (Word2vec, Glove, FastText, Doc2vec)
+* Use cross-training/fine-tuning of CNNs to create vectors/embeddings from images 
 
 ## EDA
 * To understand and get intuition about the data, idea -> visual -> hypthesis -> idea
