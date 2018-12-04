@@ -17,12 +17,12 @@
 * Add, sub, mul, div can be broadcast to index or columns depending on axis param.
 
 * The basics of indexing are as follows:
-** Operation	Syntax	Result
-** Select column	df[col]	Series
-** Select row by label	df.loc[label]	Series
-** Select row by integer location	df.iloc[loc]	Series
-** Slice rows	df[5:10]	DataFrame
-** Select rows by boolean vector	df[bool_vec]	DataFrame
+  * Operation	Syntax	Result
+  * Select column	df[col]	Series
+  * Select row by label	df.loc[label]	Series
+  * Select row by integer location	df.iloc[loc]	Series
+  * Slice rows	df[5:10]	DataFrame
+  * Select rows by boolean vector	df[bool_vec]	DataFrame
 
 * Elementwise NumPy ufuncs (log, exp, sqrt, …) and various other NumPy functions can be used with no issues on DataFrame, assuming the data within are numeric.
 * On DataFrame .dot is matmul but on Series it is dot-product.
@@ -36,9 +36,9 @@
 * With assignment of RHS to .loc the df is changed in place, without RHS a new Series is returned
 * Use loc for label-oriented slicing and iloc positional slicing
 * There are 2 explicit slicing methods, with a third general case
-* * Positional-oriented (Python slicing style : exclusive of end)
-* * Label-oriented (Non-Python slicing style : inclusive of end)
-* * General (Either slicing style : depends on if the slice contains labels or positions)
+  * Positional-oriented (Python slicing style : exclusive of end)
+  * Label-oriented (Non-Python slicing style : inclusive of end)
+  * General (Either slicing style : depends on if the slice contains labels or positions)
 * Ambiguity arises when an index consists of integers with a non-zero start or non-unit increment.
 * New columns can (also) be created with applymap
 * Multi-indexing is next level
