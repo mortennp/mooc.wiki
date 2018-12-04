@@ -22,8 +22,12 @@
 
 # Libraries
 * PyTorch
+* MXNet
+* Lasagne
 * XGBoost
 * Vorpal Wabbit
+* LightGBM
+* NLTK for Python
 * PyMC3
 * GPy
 * Spark MLib
