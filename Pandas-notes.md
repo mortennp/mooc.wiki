@@ -36,9 +36,9 @@
 * With assignment of RHS to .loc the df is changed in place, without RHS a new Series is returned
 * Use loc for label-oriented slicing and iloc positional slicing
 * There are 2 explicit slicing methods, with a third general case
-* *Positional-oriented (Python slicing style : exclusive of end)
-* •	Label-oriented (Non-Python slicing style : inclusive of end)
-* •	General (Either slicing style : depends on if the slice contains labels or positions)
+* * Positional-oriented (Python slicing style : exclusive of end)
+* * Label-oriented (Non-Python slicing style : inclusive of end)
+* * General (Either slicing style : depends on if the slice contains labels or positions)
 * Ambiguity arises when an index consists of integers with a non-zero start or non-unit increment.
 * New columns can (also) be created with applymap
 * Multi-indexing is next level
