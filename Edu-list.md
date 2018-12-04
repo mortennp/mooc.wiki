@@ -1,6 +1,8 @@
 # Moocs
-* deeplearning.ai
-* pkmital/Kadenze CADL
+* Coursera / deeplearning.ai
+* Kadenze / pkmital/CADL
+* Udacity / AI for Trading, Deep Reinforcement Learning
+* Large scale Python
 
 # DL Theory
 * DeepMind research
@@ -19,9 +21,11 @@
 * Microsoft's AI in DK/EU report
 
 # Libraries
+* PyTorch
 * XGBoost
 * Vorpal Wabbit
 * Spark MLib
 * Uber Horovod
 * Uber canvas libs
 * Kx and Q
+* Unity
