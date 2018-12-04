@@ -1,4 +1,18 @@
 # Course 2: Competitive DS / How to win Kaggle 
+
+##EDA
+* To understand and get intuition about the data, idea -> visual -> hypthesis -> idea
+* Learn the domain
+* Understand how the data was generated/sampled, to set up proper validation
+* Visualizations to explore features:
+  * histograms
+  * plots (row index vs feature value)
+  * statistics (df.describe)
+  * row index vs feature index (with legend stating NA or empty string or large number or small number)
+* Visualizations to explore feature _relations_:
+  * Pairs: scatter plot, correlation plot (pd.scatter_matrix or df.corr+plt.matshow)
+  * Groups: df.mean().plot(style='.'), df.mean().sort_values().plot(style='.')
+
 ## Metrics
 * MSE is same scale as y, RMSE is not
 * R2 is RMSE normalized to [0,1]
