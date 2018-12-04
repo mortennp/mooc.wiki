@@ -1,0 +1,1 @@
+!{sys.executable} -m pip install <library>
