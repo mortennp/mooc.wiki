@@ -25,7 +25,7 @@
 * XGBoost
 * Vorpal Wabbit
 * Spark MLib
-* Databricks Runtime ML
+* Databricks Runtime ML [here](https://docs.azuredatabricks.net)
 * Uber Horovod
 * Uber canvas libs
 * Kx and Q
