@@ -60,8 +60,11 @@
 * Best constant prediction for MSE family is mean of target value
 * Mean Absolute Error (MAE) - favor it over MSE if you are sure there are outliers (of target value?) as it is more robust than MSE
 * Best constant prediction for MAE is median of target value
-* Mean Squared Percentage Error (MSPE) - best constant prediction is weighted target mean
-* Mean Absolute Percentage Error (MAPE) - best constant prediction is weighted target median
+* Mean Squared Percentage Error (MSPE) - weighted version of MSE, best constant prediction is weighted target mean
+* Mean Absolute Percentage Error (MAPE) - weighted version of MAE, best constant prediction is weighted target median
+* Mean Squared Logarithmic Error (MSLE) - MSE in log space, best constant prediction is target mean in log space
+* Bookmark "Classification metrics review"
+* 
 * Similarly Cohen’s Kappa (maybe the quadratic weighted?) is normalization of ... what?
 * In general best constant prediction is derived by setting derivative of metric to zero and solving for the value of the constant
 * Strictly loss is a proxy for metric when library does not support optimizing metric
