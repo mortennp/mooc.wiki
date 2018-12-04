@@ -24,6 +24,8 @@
 * PyTorch
 * XGBoost
 * Vorpal Wabbit
+* PyMC3
+* GPy
 * Spark MLib
 * Databricks Runtime ML [here](https://docs.azuredatabricks.net)
 * Uber Horovod
