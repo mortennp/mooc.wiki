@@ -23,7 +23,7 @@
 # Libraries
 * xarray
 * Dask, Dask-ML
-* Joblib (for Dask and sklearn)
+* Distributed, Joblib, dask.distributed (for sklearn)
 * PyViz
 * intake
 * PyTorch
