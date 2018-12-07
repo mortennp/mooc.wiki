@@ -21,6 +21,8 @@
 * Microsoft's AI in DK/EU report
 
 # Libraries
+* xarray
+* intake
 * PyTorch
 * MXNet
 * Lasagne
