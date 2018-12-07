@@ -21,6 +21,7 @@
 * Microsoft's AI in DK/EU report
 
 # Libraries
+* PyToolz, PySpark
 * xarray
 * Dask, Dask-ML
 * Distributed, Joblib, dask.distributed (for sklearn)
