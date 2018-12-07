@@ -22,7 +22,8 @@
 
 # Libraries
 * xarray
-* dask
+* Dask, Dask-ML
+* Joblib (for Dask and sklearn)
 * PyViz
 * intake
 * PyTorch
