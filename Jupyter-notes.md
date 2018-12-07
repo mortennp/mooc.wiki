@@ -1,3 +1,8 @@
+# Debugging
+* %pdb
+* %debug
+* [PixieDust](https://pixiedust.github.io/pixiedust/use.html) debugger
+
 # Env
 * import sys
 * !conda install --yes --prefix {sys.prefix} <package>
