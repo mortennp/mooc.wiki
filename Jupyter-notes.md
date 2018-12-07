@@ -1,3 +1,8 @@
+# Magics
+* Full [list](https://ipython.readthedocs.io/en/stable/interactive/magics.html)
+* Use %debug with no args for post-mortem, with args for pre-mortem
+* %pdb is automatic post-mortem %debug
+
 # Debugging
 * %pdb
 * %debug
