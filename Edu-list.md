@@ -22,6 +22,8 @@
 
 # Libraries
 * xarray
+* dask
+* PyViz
 * intake
 * PyTorch
 * MXNet
