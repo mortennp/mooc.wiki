@@ -16,6 +16,7 @@
 * Latent Dirichlet Allocation
 * NUTS sampler
 * Gradient Boosted Decision Trees
+* Bayesian for Hackers / TensorFlow Probability [here](https://medium.com/tensorflow/an-introduction-to-probabilistic-programming-now-available-in-tensorflow-probability-6dcc003ca29e?linkId=60908456)
 
 # Reports
 * Microsoft's AI in DK/EU report
