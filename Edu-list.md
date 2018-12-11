@@ -17,6 +17,7 @@
 * NUTS sampler
 * Gradient Boosted Decision Trees
 * Bayesian for Hackers / TensorFlow Probability [here](https://medium.com/tensorflow/an-introduction-to-probabilistic-programming-now-available-in-tensorflow-probability-6dcc003ca29e?linkId=60908456)
+* Advances in Financial ML [here](https://www.quantopian.com/posts/introduction-to-advances-in-financial-machine-learning-by-lopez-de-prado?utm_source=Twitter&utm_medium=web&utm_campaign=ldp_machinelearning)
 
 # Reports
 * Microsoft's AI in DK/EU report
