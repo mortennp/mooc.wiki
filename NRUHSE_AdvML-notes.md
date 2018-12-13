@@ -1,5 +1,10 @@
 # Course 2: Competitive DS / How to win Kaggle 
 
+## Instructors
+Instructors
+https://github.com/geffy
+https://github.com/kaz-Anova 
+
 ## Intro
 * No free lunch: There is no method which outperforms all others for all tasks, or For every method we can construct a task for which this particular method will not be the best
 * sklearn has instruction illustration of [decision surfaces]( http://scikit-learn.org/stable/auto_examples/classification/plot_classifier_comparison.html)
