@@ -12,6 +12,7 @@
 * AlphaZero
 
 # ML Theory
+* Factorization Machines (
 * Variational EM algo
 * Latent Dirichlet Allocation
 * NUTS sampler
@@ -28,16 +29,21 @@
 * Dask, Dask-ML
 * Distributed, Joblib, dask.distributed (for sklearn)
 * PyViz
+* Pandas Bokeh
 * intake
 * PyTorch
+* keras
+* TensorFlow
 * MXNet
 * Lasagne
 * XGBoost
 * Vorpal Wabbit
 * LightGBM
 * NLTK for Python
+* TensorFlow Probability
 * PyMC3
 * GPy
+* libFM
 * Spark MLib
 * Databricks Runtime ML [here](https://docs.azuredatabricks.net)
 * Uber Horovod
