@@ -73,12 +73,15 @@
 * For some algos weighted resampling of the training data can also be used
 
 ## Mean encodings
+* For interaction of categorical feature with binary classification target
 * With Goods = number of ones and Bads = number of zeros
   * Likelihood (avg/mean)
   * Weight of evidence (ln(Goods/Bads)*100)
   * Sum
   * Diff
 * Regularization of mean encodings
-  * Stratified CV (calc mean encoding on train and add as feature in holdout, use global mean for NA, then fit (using another CV loop))
-  * Smoothing: (mean(target)*nrows + globalmean * alpha)/(nrows+alpha)
-  * 
+  * Stratified k-fold CV (calc mean encoding on train and add as feature in holdout, use global mean for NA, then fit (using another CV loop))
+  * Smoothing (mean(target)*nrows + globalmean * alpha)/(nrows+alpha)
+  * Noise - crucial for LOO mean encoding, which is otherwise very leaky
+  * Expanding mean - implemented in CatBoost
+* Extensions exist to multiclass as well as to regression.
