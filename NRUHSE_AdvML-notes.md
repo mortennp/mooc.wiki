@@ -1,5 +1,7 @@
 # Course 2: Competitive DS / How to win Kaggle 
 
+(Search HM for "NRUHSE_AdvML notes")
+
 ## Instructors
 Instructors
 https://github.com/geffy
