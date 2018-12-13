@@ -71,3 +71,12 @@
 * Most libraries support optimizing MSE family directly
 * When library does not support metric one can always use early stopping (detecting when metric stops decreasing, even if loss is still decreasing)
 * For some algos weighted resampling of the training data can also be used
+
+## Mean encodings
+* With Goods = number of ones and Bads = number of zeros
+  * Likelihood (avg/mean)
+  * Weight of evidence (ln(Goods/Bads)*100)
+  * Sum
+  * Diff
+* Regularization of mean encodings
+
