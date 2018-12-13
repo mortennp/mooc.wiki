@@ -79,4 +79,6 @@
   * Sum
   * Diff
 * Regularization of mean encodings
-
+  * Stratified CV (calc mean encoding on train and add as feature in holdout, use global mean for NA, then fit (using another CV loop))
+  * Smoothing: (mean(target)*nrows + globalmean * alpha)/(nrows+alpha)
+  * 
