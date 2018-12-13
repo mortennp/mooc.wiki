@@ -12,7 +12,9 @@
 * AlphaZero
 
 # ML Theory
-* Factorization Machines (
+* Factorization Machines 
+* tSNE
+* BrayCurtis metric, Dimensionality reduction in general (PCA, auto encoder, tSNE)
 * Variational EM algo
 * Latent Dirichlet Allocation
 * NUTS sampler
@@ -43,6 +45,8 @@
 * TensorFlow Probability
 * PyMC3
 * GPy
+* scikit-optimize
+* GPyOpt
 * libFM
 * Spark MLib
 * Databricks Runtime ML [here](https://docs.azuredatabricks.net)
