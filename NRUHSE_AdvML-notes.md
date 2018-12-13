@@ -85,3 +85,31 @@
   * Noise - crucial for LOO mean encoding, which is otherwise very leaky
   * Expanding mean - implemented in CatBoost
 * Extensions exist to multiclass as well as to regression.
+
+## Hyperparam tuning
+* Feature engineering is usually much more valuable than hyperparam tuning
+* Understand how parameters influence model
+* Select the most influential 
+* Tune them (find the overfitting threshold and reduce to higher bias/lower variance from there)
+* Tree-based models (XGBoost, LightGBM, CatBoost, RandomForest, ExtraTrees): 
+  * Increasing max depth, num estimators, num rounds, subsample/fraction allow more (over)fitting
+  * Increasing min_data_in_leaf acts as regularizer
+* Neural nets:
+  * Number of layers, number of neurons, activation, and network architecture in general are obvious hyperparams
+  * Modern optimizers like Ada and Adam tend to overfit more than good old SGD, which can hence be regarded a regularizer
+  * Small batch size is a regularizer too
+  * Are there are dedicated regularizers such as L1/L2 weight penalty, drop connect, dropout
+
+## Tips and Tricks / Practical advice
+* Downcast from 64 bit types to 32 bit types when possible lossless to memory and fit time
+* Convert from CSV to hdf5/npy
+* Process large datasets in chunks
+* Start with LightGBM as lightning fast
+* Start with simple model in e2e pipeline of reading data, adding features, fitting, tuning, submitting
+* While feature engineering use simple model such as RandomForest to measure quality of added features, the more complex models will get same or better lift from good features
+* Fix seeds for reproduceability
+* Us CVS system, such as Git 
+* Read research papers
+* Follow forums and public kernels
+* One notebook pr. submission
+* Organise code so switching from cross validation (train/val) to submission (full train/test) is factored out
