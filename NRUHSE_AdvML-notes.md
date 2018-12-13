@@ -72,7 +72,7 @@
 * When library does not support metric one can always use early stopping (detecting when metric stops decreasing, even if loss is still decreasing)
 * For some algos weighted resampling of the training data can also be used
 
-## Mean encodings
+## Mean encodings (aka Advanced Features I)
 * For interaction of categorical feature with binary classification target
 * With Goods = number of ones and Bads = number of zeros
   * Likelihood (avg/mean)
@@ -113,3 +113,15 @@
 * Follow forums and public kernels
 * One notebook pr. submission
 * Organise code so switching from cross validation (train/val) to submission (full train/test) is factored out
+
+## Advanced Features II
+* Group on something (categorical) and use any math/stat function: min, max, mean, median, std, var, sum, quantile
+* If not obvious grouping use mean encode all variables and use kNN with BrayCurtis distance metric
+* Matrix factorization can be regarded as both dim reduction and feature encoding: PCA, SVD, NMF
+* Feature interactions: categorical features can be 
+  * ...textually joined with separator, and the text-join can then be one-hot encoded
+  * or each feature can be separately one-hot encoded, and the resulting feature columns can be pairwise multiplied
+  * or some other math/stat op
+* Bulk generate features and use RandomForest of some sparsity constraint to find most important
+* Some tree models (and neural networks) implicitly generate an encoding
+* tSNE: play with perplexity or get fooled easy
