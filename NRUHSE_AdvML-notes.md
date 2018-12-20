@@ -132,3 +132,9 @@ https://github.com/kaz-Anova
 * Bulk generate features and use RandomForest of some sparsity constraint to find most important
 * Some tree models (and neural networks) implicitly generate an encoding
 * tSNE: play with perplexity or get fooled easy
+
+## Ensembling
+* Ensemle methods come in two flavors: bagging and boosting
+* Bagging is averaging several deep/full-variance base estimator fits to reduce variance/overfitting. Depending on whether each fit is on subset of data and/or features bagging is called: pasting, bagging, random subspaces or random patches
+* Boosting is sequentially combining shallow/week base estimators to reduce their combined bias
+* Random Forest and Extra Trees are two averaging algos for decision trees
