@@ -12,3 +12,4 @@
 * sklearn support different algorithms/optimizers for the same problems: Lasso, LassoLars, LassoCV, LassoLarsCV, BayesianLasso
 * Logistic regression supports name of different solvers on the command line, different solvers support different regularizers and have different characteristics
 * Transforms (of features) use the same .fit signature as estimators
+* Many of the sklearn estimators support multi-output in the sense that the dimensions of the output has intra-dependencies, so would not be the same to fit D single-dimension models
