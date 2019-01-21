@@ -1,3 +1,18 @@
+# Course 5: Deep Learning in Computer Vision
+
+# Week 1
+* Viola-Jonas was first successful face recognition (non-DL).
+* David Marr's 1970 model of human vision system.
+* Informally success of a CV solution could be measured by CV-specialized Turing test: what and where?
+* Pin-hole model discussed by ancient Greeks still valid
+* Upon projection from 3D to 2D angles and distances are always lost (a square can appear rect), and depending on optics linearity sometimes lost too
+* Fundamentally a digital image is a sampling/discretization of the brightness in the the 2D projection - brightness scale represented with a fixed number of bits
+* Human eye: lens ~ lens, pupil ~ aperture (pin-hole), retina ~ sensor array
+* Human visual system has cones that measure color and rods that measure brightness, fovea has highest density of cones and almost absent of rods
+* Fovea is 1 or 2 degrees wide, and outside cones are almost absent (and rods increase to max at 30 degrees each side of fovea)
+* Physiological focus point moves every 100ms and thus the physical signal picked up by visual systems is a succession of samples of the scene with sharp focus around fovea
+* The brain makes a stable perception out of this blurry input!
+
 # Course 2: Competitive DS / How to win Kaggle 
 
 (Search HM for "NRUHSE_AdvML notes")
