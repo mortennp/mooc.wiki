@@ -12,6 +12,17 @@
 * Fovea is 1 or 2 degrees wide, and outside cones are almost absent (and rods increase to max at 30 degrees each side of fovea)
 * Physiological focus point moves every 100ms and thus the physical signal picked up by visual systems is a succession of samples of the scene with sharp focus around fovea
 * The brain makes a stable perception out of this blurry input!
+* There are three types of cones (S, M, L) with different response modes across the wavelength spectrum
+* The human translation from spectrum input to cone response is lossfull, different spectrums can produce the same cone response: metamer
+* Trichromatic color theory says one can obtain any color as weighted combo of three base colors
+* Grassman's Laws encode that color matching appear to be linear
+* CIE RGB 1931 correspond the primaries to the cone system (full analog, each primary is a wavelength)
+* However, experiments show that negative weights are needed too to represent all wavelengths as an RGB combo
+* RGB only uses weights, no explicit brightness and chromaticity info
+* CIE XYZ 1931 was an attempt to explicitly code that (Y=brightness, X,Z chromacity)
+* Difference between sRGB, AdobeRGB, etc. is the primaries they use, and hence the gamut they can cover
+* Human perceive brightness diff in dark areas better than in bright, so models gamma-transform Y and store transformed
+* In digital camera the sensor see only brightness, but in from is a Bayer filter with primary colors in in array, one for each pixel, and demosaicing is necessary to interpolate colors
 
 # Course 2: Competitive DS / How to win Kaggle 
 
