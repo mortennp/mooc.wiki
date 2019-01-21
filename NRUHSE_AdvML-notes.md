@@ -1,6 +1,6 @@
 # Course 5: Deep Learning in Computer Vision
 
-# Week 1
+## Intro
 * Viola-Jonas was first successful face recognition (non-DL).
 * David Marr's 1970 model of human vision system.
 * Informally success of a CV solution could be measured by CV-specialized Turing test: what and where?
@@ -23,6 +23,20 @@
 * Difference between sRGB, AdobeRGB, etc. is the primaries they use, and hence the gamut they can cover
 * Human perceive brightness diff in dark areas better than in bright, so models gamma-transform Y and store transformed
 * In digital camera the sensor see only brightness, but in from is a Bayer filter with primary colors in in array, one for each pixel, and demosaicing is necessary to interpolate colors
+
+## Basic image processing
+* Linear brightness correction is very rarely "harmful" as preprocessing in CV pipeline
+* But non-linear (gamma-parameterized) is sometimes necessary for perceptual improvement (high contrast images where you want to recover details in dark)
+* Histogram normalization (non-parametric) sometimes used on high-contrast images too
+* Spatial filter with weights ~ filter kernel, for example Box Filter is linear (non-weighted) average, any weight that sum top 1 are valid
+* Convolution means application of filter
+* Gaussian Kernel uses filter weights from bivariate Gaussian, best practices is to set filter half-width to approx 3\sigma, do-noise vs blur trade-off
+* Sharpening is basically adding a fraction (\alpha) of the diff between the orig and the blurred, because that diff is the detail - usually implemented/encoded with umask
+* Formally edges are defined in terms of intensity gradients, which in discretized land can be approximated with finite differences
+* Finite difference filters: Roberts, Prewitt, Sobel, Sharr
+* It follows that edge detection is very sensitive to noise, so usually (Gaussian) blur is applied before the edge filter - can be combined into single convolution.
+* Canny edge detector (1986) applies non-maximum suppression to the map of gradient magnitude that result from FD filtering.
+* DL can overcome some of the inherent limitations that Canny has because it is brightness-gradient-based. 
 
 # Course 2: Competitive DS / How to win Kaggle 
 
